@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/brand/logo-512.png" width="140" alt="3D Shorts Kit logo"></p>
+
 # Blender 3D Shorts Skill for Claude Code: cinematic Roblox-style animated YouTube Shorts, TikTok & Reels
 
 **A free, open-source Claude Code skill (agent skill) and Python toolkit that turns Blender into a pipeline for cinematic 3D animated vertical videos**: YouTube Shorts, TikTok and Instagram Reels with a blocky Roblox-style cast. It covers a measured style bible, shot grammar taken from top-performing channels, character acting rules, realistic sound design, physics checks and automatic QA gates. A fast Eevee render pipeline keeps renders cheap.
@@ -90,6 +92,8 @@ If this skill saved you time, you can support further work (more set kits, anima
 - Ko-fi: https://ko-fi.com/nurdamiron
 
 A star on the repo helps other creators find it too.
+
+**Full 3D Shorts Kit** (niche finder, 10 lessons, production scripts, sound guide, CLAUDE.md + AGENTS.md for Codex, brand kit): https://ko-fi.com/nurdamiron/shop
 
 ## License
 MIT for code and docs. Example frames are renders of CC0 assets (Kenney). Competitor videos were analysed for measurements only; none of their footage is included.
