@@ -93,7 +93,7 @@ If this skill saved you time, you can support further work (more set kits, anima
 
 A star on the repo helps other creators find it too.
 
-**Full 3D Shorts Kit** (niche finder, 10 lessons, production scripts, sound guide, CLAUDE.md + AGENTS.md for Codex, brand kit): https://ko-fi.com/nurdamiron/shop
+**Full 3D Shorts Kit** (niche finder, 10 lessons, production scripts, sound guide, CLAUDE.md + AGENTS.md for Codex, brand kit): https://ko-fi.com/s/8b5142798c
 
 ## License
 MIT for code and docs. Example frames are renders of CC0 assets (Kenney). Competitor videos were analysed for measurements only; none of their footage is included.
