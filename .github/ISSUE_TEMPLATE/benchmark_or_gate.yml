@@ -1,0 +1,9 @@
+name: Benchmark or gate suggestion
+description: A measured number, a new reference format or a better QA gate
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: {label: What did you measure, description: "Video link, how you measured (cuts, LUFS, shot sizes), the numbers."}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Proposed change to STYLE-BIBLE.md}
