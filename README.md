@@ -84,6 +84,13 @@ python tools/qa_compare.py my_short.mp4 --ref benchmark.mp4 --out qa/
 
 **Does it work for 2D or other styles?** The shot grammar, sound, physics and QA gates are style-independent. Only `cine.py` is specific to blocky 3D characters.
 
+## Support
+If this skill saved you time, you can support further work (more set kits, animation library, sound packs):
+- GitHub Sponsors: https://github.com/sponsors/nurdamiron
+- Ko-fi: https://ko-fi.com/nurdamiron
+
+A star on the repo helps other creators find it too.
+
 ## License
 MIT for code and docs. Example frames are renders of CC0 assets (Kenney). Competitor videos were analysed for measurements only; none of their footage is included.
 
