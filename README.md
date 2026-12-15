@@ -1,5 +1,20 @@
 <p align="center"><img src="docs/brand/logo-512.png" width="140" alt="3D Shorts Kit logo"></p>
 
+<p align="center">
+  <a href="https://github.com/nurdamiron/claude-skill-blender-3d-shorts/stargazers"><img src="https://img.shields.io/github/stars/nurdamiron/claude-skill-blender-3d-shorts?style=for-the-badge&logo=github&color=FFC42E&labelColor=15181d" alt="GitHub stars"></a>
+  <a href="https://github.com/nurdamiron/claude-skill-blender-3d-shorts/commits/main"><img src="https://img.shields.io/github/last-commit/nurdamiron/claude-skill-blender-3d-shorts?style=for-the-badge&color=3fb950&labelColor=15181d" alt="Last commit"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/nurdamiron/claude-skill-blender-3d-shorts?style=for-the-badge&color=58a6ff&labelColor=15181d" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Blender-5.x-E87D0D?style=for-the-badge&logo=blender&logoColor=white&labelColor=15181d" alt="Blender 5.x">
+  <img src="https://img.shields.io/badge/Claude%20Code-skill-D97757?style=for-the-badge&labelColor=15181d" alt="Claude Code skill">
+  <img src="https://img.shields.io/badge/Codex-AGENTS.md-10a37f?style=for-the-badge&labelColor=15181d" alt="Codex AGENTS.md">
+</p>
+<p align="center">
+  <a href="https://github.com/sponsors/nurdamiron"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=githubsponsors&labelColor=15181d" alt="Sponsor"></a>
+  <a href="https://ko-fi.com/nurdamiron"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white&labelColor=15181d" alt="Ko-fi"></a>
+  <a href="https://ko-fi.com/s/8b5142798c"><img src="https://img.shields.io/badge/Get-the%20full%20kit-FFC42E?style=for-the-badge&labelColor=15181d" alt="Full kit"></a>
+  <a href="https://github.com/nurdamiron/claude-skill-blender-3d-shorts/issues"><img src="https://img.shields.io/github/issues/nurdamiron/claude-skill-blender-3d-shorts?style=for-the-badge&labelColor=15181d" alt="Issues"></a>
+</p>
+
 # Blender 3D Shorts Skill for Claude Code: cinematic Roblox-style animated YouTube Shorts, TikTok & Reels
 
 **A free, open-source Claude Code skill (agent skill) and Python toolkit that turns Blender into a pipeline for cinematic 3D animated vertical videos**: YouTube Shorts, TikTok and Instagram Reels with a blocky Roblox-style cast. It covers a measured style bible, shot grammar taken from top-performing channels, character acting rules, realistic sound design, physics checks and automatic QA gates. A fast Eevee render pipeline keeps renders cheap.
@@ -7,6 +22,22 @@
 ![Before / after: flat unlit characters vs the cinematic look](docs/images/before-after-cinematic-look.png)
 
 *Left: a typical "cheap" 3D short (unlit characters, pixel faces, floating specks). Right: the same scene after `cine.py`: lit fabric and plastic materials, bevelled blocks, smooth expression decals, film grade.*
+
+## How the pipeline works
+```mermaid
+flowchart LR
+  A[Topic + official source] --> B[Script + voice timings]
+  B --> C[Shot list: action + sound per line]
+  C --> D[Scene: cine.py look]
+  D --> E{physics_check}
+  E -- FAIL --> D
+  E -- PASS --> F[Draft: 3 frames, Eevee]
+  F --> G[Final render per shot]
+  G --> H[Real-recording sound mix]
+  H --> I{qa_compare}
+  I -- FAIL --> C
+  I -- PASS --> J[Publish]
+```
 
 ## Why 3D animated Shorts look cheap, and how this fixes it
 Measured on top-performing animated channels (3D Roblox cinema, 2D Roblox cartoons, 3D survival explainers) versus a typical self-made Short:
@@ -85,6 +116,9 @@ python tools/qa_compare.py my_short.mp4 --ref benchmark.mp4 --out qa/
 **Can I use it without Roblox assets?** Yes. It uses generic blocky characters (CC0 Kenney / Quaternius). No Roblox assets or trademarks are included or required.
 
 **Does it work for 2D or other styles?** The shot grammar, sound, physics and QA gates are style-independent. Only `cine.py` is specific to blocky 3D characters.
+
+## Star history
+<a href="https://star-history.com/#nurdamiron/claude-skill-blender-3d-shorts&Date"><img src="https://api.star-history.com/svg?repos=nurdamiron/claude-skill-blender-3d-shorts&type=Date&theme=dark" alt="Star history chart" width="600"></a>
 
 ## Support
 If this skill saved you time, you can support further work (more set kits, animation library, sound packs):
